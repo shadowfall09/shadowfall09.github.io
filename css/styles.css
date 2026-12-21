@@ -192,3 +192,5 @@ footer {
   .kv { grid-template-columns: 1fr; gap: 2px; }
   .kv dd { margin-bottom: 8px; }
 }
+
+.pubs > li + li { margin-top: 14px; }
