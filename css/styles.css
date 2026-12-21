@@ -194,3 +194,4 @@ footer {
 }
 
 .pubs > li + li { margin-top: 14px; }
+.meta b { font-weight: 600; color: var(--fg); }
